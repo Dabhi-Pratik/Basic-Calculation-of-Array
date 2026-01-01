@@ -45,12 +45,13 @@ p {
     justify-content: center;
     align-items: center;
     gap: 8px;
-    margin-bottom: 15px;
+    /* margin-bottom: 15px; */
     margin-top: 15px;
 }
 
 button {
     padding: 10px;
+    margin: 5px;
     cursor: pointer;
     border: none;
     background: rgba(0, 128, 0, 0.508);
