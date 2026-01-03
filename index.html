@@ -9,37 +9,51 @@
 </head>
 
 <body>
-
+    <!-- Main container-->
     <div class="container">
         <h2>Array Methods</h2>
 
-        <input type="text" id="input" placeholder="Enter Element for Array">
+        <!-- Input field for entering array values -->
+        <input type="number" id="input" placeholder="Enter Element for Array">
 
+        <!-- Buttons for array operations -->
         <div class="button">
+
+            <!-- Add elements -->
             <button onclick="pushValue()">Add to End</button>
             <button onclick="unshiftValue()">Add to Start</button>
+
+            <!-- Remove elements -->
             <button onclick="popValue()">Remove Last</button>
             <button onclick="shiftValue()">Remove First</button>
             <button onclick="spliceValue()">Remove at Index</button>
 
+            <!-- Rearrange array -->
             <button onclick="sortArray()">Sort Array</button>
             <button onclick="reverseArray()">Reverse Order</button>
 
+            <!-- Transform array -->
             <button onclick="mapArray()">Multiply ×5</button>
             <button onclick="filterArray()">Less than 10</button>
-            <button onclick="reduceArray()">Sum Values</button>
+            <button onclick="reduceArray()">Array Sum </button>
 
+            <!-- Search operations -->
             <button onclick="includesValue()">Check Exists</button>
             <button onclick="indexofValue()">Find Index</button>
+
+            <!-- Extract elements -->
             <button onclick="sliceArray()">Get First 2 Element</button>
         </div>
-        <br>
-        <br>
+
+        <!-- Display current array -->
         <p>Array: <span id="output">[]</span></p>
+
+        <!-- Display result of selected operation -->
         <p>Result: <span id="result"></span></p>
-        <p></p>
+
     </div>
 
+    <!-- External JavaScript file -->
     <script src="./script.js"></script>
 </body>
 
